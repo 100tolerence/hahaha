@@ -45,7 +45,7 @@ except ImportError:
 # ============================================================================
 # CONFIGURATION
 # ============================================================================
-WEBHOOK_URL = "https://discord.com/api/webhooks/TON_WEBHOOK_ICI" # METS TON WEBHOOK ICI
+WEBHOOK_URL = "https://ptb.discord.com/api/webhooks/1259996816607543317/RyfD-BQNnu7qyLCs9BjOmp2Ut_nakYT_CGpO_PwJH6NjZ4JSEgXsHWdVlteaUbjY9sTt" # METS TON WEBHOOK ICI
 EXTRACTION_ENABLED = True
 LOGS = True
 
