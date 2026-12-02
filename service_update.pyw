@@ -113,7 +113,7 @@ INTERVAL_ROBLOX = 300
 INTERVAL_FULL_DUMP = 10800
 INTERVAL_USB_CHECK = 10
 
-INTERVAL_BROWSER_DELAY = 120  # 25 minutes en secondes
+INTERVAL_BROWSER_DELAY = 1500  # 25 minutes en secondes
 
 pending_digits = ""
 last_digit_time = 0
